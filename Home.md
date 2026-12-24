@@ -1,1 +1,22 @@
-Welcome to the aether-flowchart wiki!
+Aether Flowchart adds a **Flowchart** block to the Aether page builder. It shows a process, such as getting a referral or applying for a program, as numbered steps that readers follow in order, with decisions that send them to different steps by their answer. It is for Statamic sites built on the Aether page builder, and for the editors who write those processes.
+
+Editors build the steps in the Control Panel as a list of cards with buttons, with no diagram to draw, and the save is refused while a step goes nowhere, cannot be reached, or no path ends. The page prints the flowchart's text version: a numbered list in which every jump and every choice names the step it goes to. The chart drawn from the same steps arrives in a later release.
+
+This wiki holds the documentation: a walkthrough, the reference, and troubleshooting. The [README](https://github.com/UAMS-Web/aether-flowchart#readme) keeps an overview, the requirements and installation.
+
+## Getting started
+
+*   [Installation (README)](https://github.com/UAMS-Web/aether-flowchart#installation): add the package to a Statamic install.
+*   [Walkthrough](Walkthrough): add a Flowchart block, build its steps, and view the page.
+
+## Troubleshooting
+
+*   [Troubleshooting](Troubleshooting): one entry per symptom, with its cause and fix.
+
+## Reference
+
+*   [Reference](Reference): the block's handles, fields, step list, editor and checks.
+
+## Project
+
+*   [Project](Project): where the add-on is developed and how to report a problem.
