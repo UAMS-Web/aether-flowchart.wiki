@@ -28,4 +28,6 @@ Save the entry and view the page. The block shows its heading, the introduction,
 
 ## Go further
 
-*   [Reference](Reference): every field, the stored step list, the editor and the checks.
+*   [Using the block](Using-the-block): every field, menu and button, and what each message means.
+*   [Writing good steps](Writing-good-steps): how to turn a process into steps people can follow.
+*   [Reference](Reference): the stored values, the limits and the checks.
